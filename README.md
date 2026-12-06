@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andersen-labs/.github/main/profile/assets/repos/PrintDeploy.svg" width="100%" alt="PrintDeploy"></p>
+
 <!--
 [ES] PrintDeploy: detecta marca y modelo de las impresoras de red e instala el driver adecuado más reciente; escáner, colas y servidor.
 [EN] PrintDeploy: detects brand and model of network printers and installs the newest suitable driver; scanner, queues and server.
